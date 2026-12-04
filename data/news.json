@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-04T05:48:17.503729+09:00",
-  "count": 120,
+  "updatedAt": "2026-12-04T12:47:31.384643+09:00",
+  "count": 119,
   "items": [
+    {
+      "title": "令和７（2025）年産業連関構造調査（医療業・社会福祉事業等投入調査）にご協力ください",
+      "pubDate": "2026-12-04T11:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/toukei/list/sanren/r7-sanren-chosa.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "採用情報（任期付職員（就労支援専門官）募集情報）",
+      "pubDate": "2026-12-04T10:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-syuuroushiensenmonkan_00002.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "採用情報（任期付職員（災害等危機管理対策室主査）募集情報の取消し）",
+      "pubDate": "2026-12-04T10:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-saigaitoukikikanritaisakushitsusyusa.html",
+      "source": "mhlw"
+    },
     {
       "title": "2026年11月９日 第138回社会保障審議会介護保険部会 議事録",
       "pubDate": "2026-12-03T19:00:00+09:00",
@@ -114,12 +132,6 @@
       "title": "人事労務マガジン定例第194号 年次有給休暇を取得しやすい職場づくりに取り組みましょう 他",
       "pubDate": "2026-12-02T10:00:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/newpage_77735.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "採用情報（任期付職員（災害等危機管理対策室主査）募集情報）",
-      "pubDate": "2026-12-02T10:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-saigaitoukikikanritaisakushitsusyusa.html",
       "source": "mhlw"
     },
     {
@@ -702,24 +714,6 @@
       "title": "第216回労働政策審議会労働条件分科会 開催案内",
       "pubDate": "2026-11-20T14:00:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/newpage_76855.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "WEBマガジン「厚生労働」（特集[技能五輪国際大会]ほか更新）",
-      "pubDate": "2026-11-20T10:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/web_magazine/",
-      "source": "mhlw"
-    },
-    {
-      "title": "採用情報（任期付職員（地域医療計画課長補佐）募集情報）",
-      "pubDate": "2026-11-20T10:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-chiikiiryoukeikakukahosa.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "薬剤師免許の申請手続き等について",
-      "pubDate": "2026-11-20T10:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/bunya/iyakuhin/yakuzaishi/menkyo.html",
       "source": "mhlw"
     }
   ]
