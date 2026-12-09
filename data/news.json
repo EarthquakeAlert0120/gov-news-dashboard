@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-09T14:14:33.714364+09:00",
+  "updatedAt": "2026-12-10T00:48:49.240862+09:00",
   "count": 120,
   "items": [
+    {
+      "title": "第１回検討小委員会 資料",
+      "pubDate": "2026-12-09T17:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77929.html",
+      "source": "mhlw"
+    },
     {
       "title": "第24回匿名介護情報等の提供に関する専門委員会",
       "pubDate": "2026-12-09T14:00:00+09:00",
@@ -714,12 +720,6 @@
       "title": "令和８年度第２回医道審議会医師分科会医師国家試験等改善検討部会",
       "pubDate": "2026-11-26T14:00:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/newpage_77579.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "令和８年度「援護事業功労者 厚生労働大臣表彰」の受賞者（被表彰者）を決定しました",
-      "pubDate": "2026-11-26T14:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77527.html",
       "source": "mhlw"
     }
   ]
