@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-10T18:08:06.406118+09:00",
+  "updatedAt": "2026-12-11T02:33:16.378542+09:00",
   "count": 120,
   "items": [
+    {
+      "title": "上野厚生労働大臣 閣議後記者会見のお知らせ",
+      "pubDate": "2026-12-10T22:13:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77883.html",
+      "source": "mhlw"
+    },
     {
       "title": "第82回ハンセン病元患者家族補償金認定審査会",
       "pubDate": "2026-12-10T16:59:00+09:00",
@@ -210,12 +216,6 @@
       "title": "認定臨床研究審査委員会申請・情報公開システムへの不正アクセスに係る個人情報の漏えいについて",
       "pubDate": "2026-12-07T20:03:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/newpage_77887.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "上野厚生労働大臣 閣議後記者会見のお知らせ",
-      "pubDate": "2026-12-07T17:20:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77883.html",
       "source": "mhlw"
     },
     {
