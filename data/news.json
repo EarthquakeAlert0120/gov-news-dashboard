@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-14T18:16:32.728384+09:00",
+  "updatedAt": "2026-12-15T03:17:20.283260+09:00",
   "count": 118,
   "items": [
+    {
+      "title": "「第７６回障害者自立更生等厚生労働大臣表彰」について",
+      "pubDate": "2026-12-14T14:35:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77991.html",
+      "source": "mhlw"
+    },
     {
       "title": "薬事審議会 再生医療等製品・生物由来技術部会を開催します",
       "pubDate": "2026-12-14T14:00:00+09:00",
@@ -702,12 +708,6 @@
       "title": "一般職業紹介状況(令和8年10月分)について",
       "pubDate": "2026-12-01T08:30:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/newpage_77601.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "第214回労働政策審議会労働条件分科会 議事録（2026年10月30日）",
-      "pubDate": "2026-11-30T18:30:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77705.html",
       "source": "mhlw"
     }
   ]
