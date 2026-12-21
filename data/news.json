@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-18T18:01:16.361676+09:00",
+  "updatedAt": "2026-12-21T09:03:01.135615+09:00",
   "count": 120,
   "items": [
+    {
+      "title": "採用情報（期間業務職員（大臣官房会計課）募集情報）",
+      "pubDate": "2026-12-21T09:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-daijinkanboukaikeika-kikangyoumu.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "家庭用冷蔵庫の部品の自主回収のお知らせ（第１報）",
+      "pubDate": "2026-12-18T18:30:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77696.html",
+      "source": "mhlw"
+    },
     {
       "title": "委託事業に係る不正アクセスによる個人情報の漏えいについて",
       "pubDate": "2026-12-18T17:00:00+09:00",
@@ -708,18 +720,6 @@
       "title": "第１１３回社会保障審議会年金数理部会の開催について（ペーパーレス開催）",
       "pubDate": "2026-12-08T14:00:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/newpage_77085.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "第１１２回社会保障審議会年金数理部会の開催について（ペーパーレス開催）",
-      "pubDate": "2026-12-08T14:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77084.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "薬事審議会血液事業部会令和８年度第３回運営委員会（ペーパーレス・Web併用）の開催について",
-      "pubDate": "2026-12-08T14:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77070.html",
       "source": "mhlw"
     }
   ]
