@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-21T18:57:28.329474+09:00",
+  "updatedAt": "2026-12-22T11:29:29.754642+09:00",
   "count": 120,
   "items": [
+    {
+      "title": "医薬品医療機器等法に基づく行政処分について",
+      "pubDate": "2026-12-22T10:40:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78212.html",
+      "source": "mhlw"
+    },
     {
       "title": "上野厚生労働大臣 閣議後記者会見のお知らせ",
       "pubDate": "2026-12-21T17:37:00+09:00",
@@ -54,6 +60,12 @@
       "title": "厚生科学審議会 (疾病対策部会臓器移植委員会)",
       "pubDate": "2026-12-21T14:00:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127745.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "第26回 医薬品等行政評価・監視委員会資料",
+      "pubDate": "2026-12-21T13:30:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78225.html",
       "source": "mhlw"
     },
     {
@@ -708,18 +720,6 @@
       "title": "採用情報（期間業務職員（人材開発統括官）)募集情報",
       "pubDate": "2026-12-10T11:00:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-jinzaikaihatsutoukatsukan04.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "食肉検査等情報還元調査",
-      "pubDate": "2026-12-10T10:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/toukei/list/113-1-seigo.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "WEBマガジン「厚生労働」（特集[薬の適正使用]ほか更新）",
-      "pubDate": "2026-12-10T10:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/web_magazine/",
       "source": "mhlw"
     }
   ]
