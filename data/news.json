@@ -1,11 +1,53 @@
 {
-  "updatedAt": "2026-12-22T18:44:28.924118+09:00",
+  "updatedAt": "2026-12-23T09:54:54.249088+09:00",
   "count": 120,
   "items": [
+    {
+      "title": "採用情報（期間業務職員（年金局）募集情報）",
+      "pubDate": "2026-12-23T09:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-nenkinkyoku01.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "毎月勤労統計調査ー2026（令和８）年10月分結果確報",
+      "pubDate": "2026-12-23T08:30:00+09:00",
+      "link": "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2610r/2610r.html",
+      "source": "mhlw"
+    },
     {
       "title": "第230回労働政策審議会職業安定分科会を開催します",
       "pubDate": "2026-12-22T21:12:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/newpage_021225156_00117.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "労働政策審議会勤労者生活分科会とりまとめ文書",
+      "pubDate": "2026-12-22T21:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78235.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "第７回 医療関係職種の安定的な養成・確保に関する検討会：資料",
+      "pubDate": "2026-12-22T20:05:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78276.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "第135回労働政策審議会労働条件分科会労災保険部会資料",
+      "pubDate": "2026-12-22T19:04:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78274.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "令和９年度介護報酬改定に関する審議報告",
+      "pubDate": "2026-12-22T18:30:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78273.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "第62回厚生科学審議会地域保健健康増進栄養部会",
+      "pubDate": "2026-12-22T16:52:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/kenzo46_00007.html",
       "source": "mhlw"
     },
     {
@@ -678,48 +720,6 @@
       "title": "臨床研究法に関する相談窓口",
       "pubDate": "2026-12-11T15:13:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/newpage_78019.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "一人親方の特別加入団体の保険関係消滅について",
-      "pubDate": "2026-12-11T14:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77987.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "令和８年度リスクコミュニケーション「ゼロから始める！化学物質管理セミナー」の開催について",
-      "pubDate": "2026-12-11T14:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77424.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "第80回厚生科学審議会予防接種・ワクチン分科会予防接種基本方針部会の開催について",
-      "pubDate": "2026-12-11T14:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77411.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "政策と決算との対応について",
-      "pubDate": "2026-12-11T11:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/wp/yosan/other/r07/kessan.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "採用情報（任期付職員（医師共用試験専門官又は主査）募集情報）",
-      "pubDate": "2026-12-11T10:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-ishikyouyoushikensenmonkan.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "採用情報（任期付職員（医事課長補佐又は主査）募集情報）",
-      "pubDate": "2026-12-11T10:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-ijikachohosa.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "「第12回電子処方箋等検討ワーキンググループ」を開催します（開催案内）",
-      "pubDate": "2026-12-11T10:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77876.html",
       "source": "mhlw"
     }
   ]
