@@ -1,7 +1,91 @@
 {
-  "updatedAt": "2026-12-23T09:54:54.249088+09:00",
+  "updatedAt": "2026-12-23T18:25:55.994840+09:00",
   "count": 120,
   "items": [
+    {
+      "title": "第11回匿名感染症関連情報の第三者提供に関する小委員会（持ち回り）を開催しました",
+      "pubDate": "2026-12-23T16:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78311.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "医療関係職種の安定的な養成・確保に関する検討会：中間とりまとめ",
+      "pubDate": "2026-12-23T14:38:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78305.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "委託事業に係る不正アクセスによる個人情報の漏えいのおそれについて",
+      "pubDate": "2026-12-23T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78189.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "介護給付費等実態統計月報（令和８（2026）年９月審査分）",
+      "pubDate": "2026-12-23T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/kyufu/2026/09.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "薬事工業生産動態統計令和７年年報について",
+      "pubDate": "2026-12-23T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/toukei/list/105-1c.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "食品に関するリスクコミュニケーション「輸入食品の安全性確保に関する意見交換会」を開催します",
+      "pubDate": "2026-12-23T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/houdou/1111212865_00045.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "令和７（2025）年社会福祉施設等調査の概況",
+      "pubDate": "2026-12-23T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/toukei/saikin/hw/fukushi/25/index.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "労災保険料の算定に用いる労災保険率等の改定を行います",
+      "pubDate": "2026-12-23T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77913.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "厚生科学審議会 (疾病対策部会臓器移植委員会)",
+      "pubDate": "2026-12-23T11:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127745.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "第７回がんゲノム医療中核拠点病院等の指定に関する検討会（資料）",
+      "pubDate": "2026-12-23T10:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78267.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "採用情報（任期付職員（医療安全対策専門官）募集情報）",
+      "pubDate": "2026-12-23T10:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-iryouanzentaisakusenmonkan.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "採用情報（任期付職員（国際課国際保健・協力室主査）募集情報）",
+      "pubDate": "2026-12-23T10:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-kokusaikakokusaihokenkyouryokusitsusyusa.0007html",
+      "source": "mhlw"
+    },
+    {
+      "title": "厚生科学審議会（匿名感染症関連情報の第三者提供に関する小委員会）",
+      "pubDate": "2026-12-23T10:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/shingi/shingi-kousei_38060.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "第３９回厚生科学審議会がん登録部会（資料）",
+      "pubDate": "2026-12-23T09:52:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78278.html",
+      "source": "mhlw"
+    },
     {
       "title": "採用情報（期間業務職員（年金局）募集情報）",
       "pubDate": "2026-12-23T09:00:00+09:00",
@@ -150,12 +234,6 @@
       "title": "薬事審議会血液事業部会令和８年度第３回運営委員会（資料）",
       "pubDate": "2026-12-21T14:00:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/newpage_77418.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "厚生科学審議会 (疾病対策部会臓器移植委員会)",
-      "pubDate": "2026-12-21T14:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127745.html",
       "source": "mhlw"
     },
     {
@@ -642,84 +720,6 @@
       "title": "第７回 健康・医療・介護情報利活用検討会 医療等情報の二次利用に関するワーキンググループの開催案内",
       "pubDate": "2026-12-14T17:04:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/shingi/0001210262_00108.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "「第７６回障害者自立更生等厚生労働大臣表彰」について",
-      "pubDate": "2026-12-14T14:35:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77991.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "薬事審議会 再生医療等製品・生物由来技術部会を開催します",
-      "pubDate": "2026-12-14T14:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77838.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "第219回労働政策審議会労働条件分科会 開催案内",
-      "pubDate": "2026-12-14T14:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77636.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "「第307回原子爆弾被爆者医療分科会」の開催について",
-      "pubDate": "2026-12-14T14:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77534.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "統計専門職（毎月勤労統計調査（特別調査））の募集について",
-      "pubDate": "2026-12-14T11:30:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-toukeisenmon.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "薬事工業生産動態統計令和8年9月分月報について",
-      "pubDate": "2026-12-14T11:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/toukei/list/105-1c.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "第37回労働政策審議会勤労者生活分科会 議事録",
-      "pubDate": "2026-12-14T10:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78012.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "採用情報（任期付職員（研修専門官）募集情報）",
-      "pubDate": "2026-12-14T10:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-kenshusenmonkan.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "第141回社会保障審議会介護保険部会の資料について",
-      "pubDate": "2026-12-14T09:30:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78023.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "社会福祉施設職員等退職手当共済制度の在り方に関する検討会（第６回）配布資料",
-      "pubDate": "2026-12-14T08:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77969.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "日本からCEPI（セピ）に対する新たな拠出について",
-      "pubDate": "2026-12-12T10:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78018.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "第34回キャリアコンサルタント登録制度等に関する検討会（会議資料）",
-      "pubDate": "2026-12-11T17:30:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78020.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "臨床研究法に関する相談窓口",
-      "pubDate": "2026-12-11T15:13:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78019.html",
       "source": "mhlw"
     }
   ]
