@@ -1,11 +1,167 @@
 {
-  "updatedAt": "2026-12-25T09:59:13.914413+09:00",
+  "updatedAt": "2026-12-25T18:44:56.518999+09:00",
   "count": 120,
   "items": [
     {
+      "title": "職業紹介事業における職種別手数料、離職状況について",
+      "pubDate": "2026-12-25T18:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/newpage_68032.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "令和８年度（令和７年度からの繰越分）医療施設等施設整備費補助金の交付額について（５回目内示）",
+      "pubDate": "2026-12-25T15:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78369.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "令和８年度（令和７年度からの繰越分）医療提供体制施設整備交付金（３次募集）の交付額の内示について",
+      "pubDate": "2026-12-25T15:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78362.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "介護職員数の推移の更新（令和７年分）について",
+      "pubDate": "2026-12-25T14:30:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78204.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "MCM戦略を踏まえた必要な支援・法制度等の在り方について",
+      "pubDate": "2026-12-25T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_20261225.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "労働災害発生状況",
+      "pubDate": "2026-12-25T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/bunya/roudoukijun/anzeneisei11/rousai-hassei/index.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "2025年度「家庭用品に係る健康被害の</br>年次とりまとめ報告」を公表します",
+      "pubDate": "2026-12-25T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78350.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "家庭用冷蔵庫の部品の自主回収のお知らせ（第２報）",
+      "pubDate": "2026-12-25T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78339.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "医療施設動態調査（令和8(2026)年10月末概数）",
+      "pubDate": "2026-12-25T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/toukei/saikin/hw/iryosd/m26/is2610.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "最近の調剤医療費（電算処理分）の動向 令和8年度8月号",
+      "pubDate": "2026-12-25T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/topics/medias/c-med/2026/08/",
+      "source": "mhlw"
+    },
+    {
+      "title": "最近の歯科医療費（電算処理分）の動向 令和8年度8月号",
+      "pubDate": "2026-12-25T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/topics/medias/shika_iryou/2026/08/",
+      "source": "mhlw"
+    },
+    {
+      "title": "最近の医科医療費（電算処理分）の動向 令和8年度8月号",
+      "pubDate": "2026-12-25T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/topics/medias/ika_iryou/2026/08/",
+      "source": "mhlw"
+    },
+    {
+      "title": "最近の医療費の動向-MEDIAS-令和8年度8月号",
+      "pubDate": "2026-12-25T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/topics/medias/month/26/08.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "第45回労働政策審議会労働政策基本部会を開催します",
+      "pubDate": "2026-12-25T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78262.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "「キャリアコンサルタント講習の見直しに関する報告書」を公表します",
+      "pubDate": "2026-12-25T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78244.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "「長生炭鉱における潜水・発掘調査の安全性に係る報告書」について",
+      "pubDate": "2026-12-25T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78219.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "建設業の人材確保・育成に向けた取組を進めていきます～厚生労働省・国土交通省の令和９年度予算案の概要～",
+      "pubDate": "2026-12-25T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78157.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "第１回医師手当事業に関するワーキンググループ",
+      "pubDate": "2026-12-25T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78075.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "令和７（2025）年介護サービス施設・事業所調査の概況",
+      "pubDate": "2026-12-25T14:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/service25/index.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "インフルエンザに関する報道発表資料を更新しました",
+      "pubDate": "2026-12-25T13:55:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou_00025.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "新型コロナウイルス感染症に関する報道発表資料を更新しました",
+      "pubDate": "2026-12-25T13:55:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00485.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "インフルエンザ・新型コロナウイルス感染症の定点当たり報告数の推移を更新しました",
+      "pubDate": "2026-12-25T13:55:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/houkokusuunosuii_00007.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "インフルエンザの発生状況を更新しました",
+      "pubDate": "2026-12-25T13:55:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "がん検診ポータルサイトを新設しました",
+      "pubDate": "2026-12-25T13:05:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059490.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "令和９年度厚生労働省関係税制改正について",
+      "pubDate": "2026-12-25T12:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78365.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "令和９年度 厚生労働省機構・定員査定について",
+      "pubDate": "2026-12-25T10:45:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78322.html",
+      "source": "mhlw"
+    },
+    {
       "title": "令和９年度厚生労働省所管予算案関係",
       "pubDate": "2026-12-25T09:50:00+09:00",
-      "link": "https://www.mhlw.go.jp/wp/yosan/yosan/22syokanyosan/index.html",
+      "link": "https://www.mhlw.go.jp/wp/yosan/yosan/27syokanyosan/index.html",
       "source": "mhlw"
     },
     {
@@ -135,12 +291,6 @@
       "source": "mhlw"
     },
     {
-      "title": "労働政策審議会建議「中小企業退職金共済制度の見直しについて」について",
-      "pubDate": "2026-12-23T21:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78148.html",
-      "source": "mhlw"
-    },
-    {
       "title": "第11回匿名感染症関連情報の第三者提供に関する小委員会（持ち回り）を開催しました",
       "pubDate": "2026-12-23T16:00:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/newpage_78311.html",
@@ -201,12 +351,6 @@
       "source": "mhlw"
     },
     {
-      "title": "第７回がんゲノム医療中核拠点病院等の指定に関する検討会（資料）",
-      "pubDate": "2026-12-23T10:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78267.html",
-      "source": "mhlw"
-    },
-    {
       "title": "採用情報（任期付職員（医療安全対策専門官）募集情報）",
       "pubDate": "2026-12-23T10:00:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-iryouanzentaisakusenmonkan.html",
@@ -246,12 +390,6 @@
       "title": "第230回労働政策審議会職業安定分科会を開催します",
       "pubDate": "2026-12-22T21:12:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/newpage_021225156_00117.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "労働政策審議会勤労者生活分科会とりまとめ文書",
-      "pubDate": "2026-12-22T21:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78235.html",
       "source": "mhlw"
     },
     {
@@ -513,30 +651,6 @@
       "source": "mhlw"
     },
     {
-      "title": "インフルエンザに関する報道発表資料を更新しました",
-      "pubDate": "2026-12-18T13:55:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou_00025.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "新型コロナウイルス感染症に関する報道発表資料を更新しました",
-      "pubDate": "2026-12-18T13:55:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00485.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "インフルエンザ・新型コロナウイルス感染症の定点当たり報告数の推移を更新しました",
-      "pubDate": "2026-12-18T13:55:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/houkokusuunosuii_00007.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "インフルエンザの発生状況を更新しました",
-      "pubDate": "2026-12-18T13:55:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou.html",
-      "source": "mhlw"
-    },
-    {
       "title": "調査対象の皆様へ（中高年者縦断調査について）",
       "pubDate": "2026-12-18T11:00:00+09:00",
       "link": "https://www.mhlw.go.jp/toukei/saikin/hw/judan/taishousha/tn_00.html",
@@ -606,120 +720,6 @@
       "title": "第188回医学的検証作業グループ",
       "pubDate": "2026-12-17T14:00:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/newpage_78014.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "第401回労働政策審議会職業安定分科会労働力需給制度部会（開催案内）",
-      "pubDate": "2026-12-17T14:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77974.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "第80回労働政策審議会人材開発分科会監理団体審査部会 開催案内",
-      "pubDate": "2026-12-17T14:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77638.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "労働政策審議会 (人材開発分科会監理団体審査部会)",
-      "pubDate": "2026-12-17T14:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/shingi/shingi-rousei_474670.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "第4回厚生科学審議会医療用医薬品迅速・安定供給部会 開催案内",
-      "pubDate": "2026-12-17T13:55:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78139.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "令和９年度障害福祉報酬改定の基本的な方向性について",
-      "pubDate": "2026-12-17T12:28:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78081.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "総合職（化学・生物・薬学）（薬系技官）",
-      "pubDate": "2026-12-17T10:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/general/saiyo/kokka1/yakugaku.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "第１０回小児がん拠点病院等の指定に関する検討会（資料）",
-      "pubDate": "2026-12-17T10:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78118.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "第６回がんゲノム医療中核拠点病院等の指定に関する検討会（資料）",
-      "pubDate": "2026-12-17T10:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78113.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "採用情報（期間業務職員（化学物質審査専門員）募集情報）",
-      "pubDate": "2026-12-17T10:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-iyakukyoku02-kagakubussitusinsasenmonin.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "採用情報（任期付職員（企画開発係長）募集情報）",
-      "pubDate": "2026-12-17T00:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-igyoukeieisenmonkanorsyusa_00002.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "「攻めの予防医療」の具体化に向けた関係団体との意見交換会 資料",
-      "pubDate": "2026-12-16T20:15:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78137.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "第26回医薬品等行政評価・監視委員会を開催します",
-      "pubDate": "2026-12-16T16:34:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78056.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "第215回労働政策審議会労働条件分科会 議事録（2026年11月17日）",
-      "pubDate": "2026-12-16T14:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78119.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "第142社会保障審議会介護保険部会の開催について",
-      "pubDate": "2026-12-16T14:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78066.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "「第96回 労働政策審議会勤労者生活分科会中小企業退職金共済部会」を開催します（開催案内）",
-      "pubDate": "2026-12-16T14:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78053.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "令和８年度「テレワーク推進企業等厚生労働大臣表彰（輝くテレワーク賞)」の受賞者を決定しました～令和９年１月８日（金）に総務大臣表彰と併せて表彰式を開催～",
-      "pubDate": "2026-12-16T14:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78017.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "薬の情報管理に関する記事を公開しました～電子処方箋で薬の情報管理・共有をもっと便利に～",
-      "pubDate": "2026-12-16T14:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78010.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "令和８年度第３回 厚生科学審議会医薬品医療機器制度部会の開催について（Web併用）",
-      "pubDate": "2026-12-16T14:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77962.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "第190回労働政策審議会安全衛生分科会（開催案内）",
-      "pubDate": "2026-12-16T14:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77884.html",
       "source": "mhlw"
     }
   ]
