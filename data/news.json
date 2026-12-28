@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-25T18:44:56.518999+09:00",
+  "updatedAt": "2026-12-28T09:27:25.711382+09:00",
   "count": 120,
   "items": [
+    {
+      "title": "採用情報（期間業務職員（保険局）募集情報）",
+      "pubDate": "2026-12-28T09:00:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-hokenkyoku02.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "マイナポータルの一部機能の停止に伴う厚生労働省関係の手続等について",
+      "pubDate": "2026-12-25T21:10:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78404.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "がん検診ポータルサイトを新設しました",
+      "pubDate": "2026-12-25T19:50:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059490.html",
+      "source": "mhlw"
+    },
     {
       "title": "職業紹介事業における職種別手数料、離職状況について",
       "pubDate": "2026-12-25T18:00:00+09:00",
@@ -138,12 +156,6 @@
       "title": "インフルエンザの発生状況を更新しました",
       "pubDate": "2026-12-25T13:55:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "がん検診ポータルサイトを新設しました",
-      "pubDate": "2026-12-25T13:05:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059490.html",
       "source": "mhlw"
     },
     {
@@ -294,6 +306,18 @@
       "title": "第11回匿名感染症関連情報の第三者提供に関する小委員会（持ち回り）を開催しました",
       "pubDate": "2026-12-23T16:00:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/newpage_78311.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "UHCハイレベルフォーラム2025",
+      "pubDate": "2026-12-23T15:46:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78317.html",
+      "source": "mhlw"
+    },
+    {
+      "title": "UHCハイレベルフォーラム2026",
+      "pubDate": "2026-12-23T15:29:00+09:00",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78315.html",
       "source": "mhlw"
     },
     {
@@ -696,30 +720,6 @@
       "title": "先進医療会議の開催について",
       "pubDate": "2026-12-17T16:49:00+09:00",
       "link": "https://www.mhlw.go.jp/stf/newpage_78160.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "第63回厚生科学審議会疾病対策部会造血幹細胞移植委員会 資料",
-      "pubDate": "2026-12-17T16:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77835.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "「第16回 医療機器基本計画改定案策定タスクフォース」を開催します",
-      "pubDate": "2026-12-17T15:48:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78155.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "採用情報（期間業務職員（医薬局）募集情報）",
-      "pubDate": "2026-12-17T14:30:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-iyakukyoku02-gizyutsusutahhu.html",
-      "source": "mhlw"
-    },
-    {
-      "title": "第188回医学的検証作業グループ",
-      "pubDate": "2026-12-17T14:00:00+09:00",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78014.html",
       "source": "mhlw"
     }
   ]
